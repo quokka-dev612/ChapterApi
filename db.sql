@@ -1,4 +1,5 @@
-﻿CREATE DATABASE Chapter
+﻿
+CREATE DATABASE Chapter
 GO
 
 USE Chapter
@@ -12,19 +13,20 @@ CREATE TABLE Livros (
 )
 GO
 
-INSERT INTO Livros (Titulo, QuantidadePaginas, Disponivel) 
+INSERT INTO Livros (Titulo, QuantidadePaginas, Disponivel)
 VALUES ('Titulo A', 120, 1)
 GO
 
-INSERT INTO Livros (Titulo, QuantidadePaginas, Disponivel) 
+INSERT INTO Livros (Titulo, QuantidadePaginas, Disponivel)
 VALUES ('Titulo B', 220, 0)
 GO
 
--- UPDATE Livros SET Titulo = 'Titulo A1' Where Id = 1;
+-- UPDATE Livros SET Titulo = 'Titulo A1' WHERE Id = 1;
 
- -- DELETE FROM Livros WHERE Id = 1;
+-- DELETE FROM Livros WHERE Id = 1;
 
-SELECT Id, Titulo, QuantidadePaginas, Disponivel FROM Livros
+SELECT Id, Titulo, QuantidadePaginas, Disponivel
+FROM Livros
 GO
 
 CREATE TABLE Usuarios (
@@ -34,8 +36,12 @@ CREATE TABLE Usuarios (
 )
 GO
 
-INSERT INTO Usuarios (Email, Senha) VALUES ('email@sp.br', '1234')
+INSERT INTO Usuarios (Email, Senha)
+VALUES ('email@sp.br', '1234')
 GO
 
-SELECT * FROM Usuarios WHERE email = 'email@sp.br' AND senha = '1234'
+SELECT *
+FROM Usuarios
+WHERE Email = 'email@sp.br'
+AND Senha = '1234'
 GO
